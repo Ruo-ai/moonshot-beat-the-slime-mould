@@ -1,0 +1,4 @@
+Practice score: 75.5 (all 5 practice cities beaten on all 3 tests; slime mould 129.5)
+How it works: Candidate-graph selection over peaks, population bin centroids and a triangular Steiner grid; greedy coverage growth, then detour/bridge repair and prune cycles. Three fixed target sets are run and the shortest network clearing coverage/detour/cut-off proxy floors is kept.
+Change that saved the most track: Prune/repair cycles with a connectivity guard, after adding direct peak-peak links for detour shortcuts and cycle closure.
+Where it may fail: A hidden city whose real railway covers much more than ~76% of people within 1 km, or a sparse-rail city where the real track is short and our coverage target overbuilds (Warsaw-like, practice score 125.3).
